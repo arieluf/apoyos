@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Vigas Continua</title>
+    <link rel="stylesheet" href="Apoyo-styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cálculo de Reacciones en Viga</h1>
+        
+        <section class="config">
+            <label>Número de Apoyos:</label>
+            <input type="number" id="numApoyos" min="2" value="2">
+            <button onclick="generarCampos()">Configurar Viga</button>
+        </section>
+
+        <div id="inputsContainer"></div>
+        
+        <div id="resultado"></div>
+        <div id="visualizacion">
+            <div id="lineaViga"></div>
+        </div>
+    </div>
+
+    <script src="Apoyo-script.js"></script>
+</body>
+</html>
